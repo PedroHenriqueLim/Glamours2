@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Alice&family=Archivo+Black&family=League+Spartan:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body{
+    margin: 0;
+}
+
+
+.top-black {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 40px;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  background-color: white;
+  color: black;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.logo-title h1 {
+  font-size: 50px;
+  letter-spacing: 1px;
+}
+
+
+.icons {
+  display: flex;
+  gap: 15px;
+}
+
+.icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.icon img {
+  width: 40px;
+  height: 40px;
+}
+
+ .container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-around; 
+  align-items: flex-start;
+  padding-top: 100px; 
+  position: relative;
+}
+
+
+.divider {
+  width: 2px;
+  height: 400px;
+  background-color: #ccc;
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.login, .register {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 260px;
+  padding: 40px;
+  border-radius: 10px;
+  gap: 25px;
+}
+
+.login {
+  margin-right: 70px; 
+}
+
+.register {
+  margin-left: 70px; 
+}
+
+h2 {
+  font-size: 2.3em;
+  margin-bottom: 25px;
+  color: #222;
+  font-family: "League Spartan", sans-serif;
+}
+
+
+input {
+  width: 150%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  outline: none;
+  font-family: "Alice", sans-serif;
+}
+
+input:focus {
+  border-color: #e46ddf;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #e46ddf;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 20px;
+  font-family: "Archivo Black", sans-serif;
+}
+
+.btn:hover {
+  background-color: #d35cd0;
+}
+
+.esqueci {
+  font-size: 0.9em;
+  color: #777;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+.esqueci:hover {
+  color: #e46ddf;
+}
+
+.ajuda{
+    margin-top: 120px;
+    text-align: center;
+    font-size: 25px;
+    color:#e46ddf;
+    font-family: "Open Sans", sans-serif;
+}
+
+.link__entrar{
+  text-decoration: none;
+  color: #fff;
+}
+
+.carrinho-icon {
+  position: relative; 
+  display: inline-block;
+}
+
+.carrinho-icon a {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.contador-carrinho {
+  position: absolute;
+  top: -6px; 
+  right: -6px; 
+  background-color: #ff4081;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 3px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.carrinho-icon a.animar {
+  animation: shake 0.5s ease;
+}
+
+
+.contador-carrinho.pulsar {
+  transform: scale(1.3);
+  background-color: #e73370;
+}
+
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+  75% { transform: rotate(-5deg); }
+}
+
+.aviso-carrinho {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #222;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  z-index: 9999;
+}
+
+.aviso-carrinho.visivel {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho de Compras</title>
+  <link rel="stylesheet" href="carrinho.css">
+</head>
+<body>
+
+   <header>
+    <div class="top-black">
+      <div class="logo-title">
+        <div class="logo">GG</div>
+        <h1>GLAMOUR'S</h1>
+      </div>
+      <div class="icons">
+        <div class="icon">
+          <a><img src="Icons/user.png" alt="Usuário"></a>
+          <a class="link__entrar" href="entrar.html"><p class="nome__entrar">Entrar</p></a>
+        </div>
+        <div class="icon carrinho-icon">
+          <a href="carrinho.html">
+            <img class="carrinho" src="Icons/carrinho.png" alt="Carrinho">
+            <span id="contador-carrinho" class="contador-carrinho">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+   <main class="carrinho-container">
+    <h2>Seu Carrinho</h2>
+
+    <div id="carrinho-vazio">
+      <img src="Icons/carrinho-carrinho (1).png" alt="Carrinho vazio">
+      <p>Seu carrinho está vazio</p>
+    </div>
+
+    <div id="carrinho-itens"></div>
+
+    <div class="botoes">
+      <button id="limparCarrinho">🗑️ Limpar Carrinho</button>
+      <button id="comprarItens">🛍️ Comprar Itens</button>
+    </div>
+  </main>
+
+  <script src="carrinho.js"></script>
+  <script src="entrar.js"></script>
+
+  <script>
+    document.getElementById('comprarItens').addEventListener('click', () => {
+      window.location.href = 'checkout.html';
+    });
+  </script>
+
+</body>
+</html>

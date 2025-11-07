@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLAMOUR'S</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sua Página</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  
+  <header>
+    <div class="top-black">
+      <div class="logo-title">
+        <div class="logo">GG</div>
+        <h1>GLAMOUR'S</h1>
+      </div>
+      <div class="icons">
+        <div class="icon">
+          <a><img src="Icons/user.png" alt="Usuário"></a>
+  
+          <a class="link__entrar" href="entrar.html"><p class="nome__entrar">Entrar</p></a>
+        </div>
+        <div class="icon carrinho-icon">
+          <a href="carrinho.html">
+            <img class="carrinho" src="Icons/carrinho.png" alt="Carrinho">
+            <span id="contador-carrinho" class="contador-carrinho">0</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+    <nav class="menu">
+      <ul>
+        <li><a href="maincompra.html">Feminino</a></li>
+        <li><a href="maincompra.html">Masculino</a></li>
+        <li><a href="maincompra.html">Infantil</a></li>
+        <li><a href="maincompra.html">Moda</a></li>
+        <li><a href="maincompra.html">Ofertas</a></li>
+      </ul>
+    </nav>
+
+    <div class="promo">
+      Ganhe 10% OFF na primeira compra com o cupom <strong>PRIMEIRACOMPRA</strong>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="slides fade">
+      <img src="Icons/mulherloira.webp" alt="Banner Primavera">
+    </div>
+
+    <div class="slides fade">
+      <img src="Icons/criancaodeio.webp" alt="Banner Verão">
+    </div>
+
+    <div class="slides fade">
+      <img src="Icons/vestidos.webp" alt="Banner Outono">
+    </div>
+
+    <div class="dots">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+  </section>
+
+  <section class="search-bar">
+    <div class="search-container">
+      <div class="logo-small">GG</div>
+      <input type="text" placeholder="O que você procura hoje?">
+      <div class="robot">🤖</div>
+    </div>
+  </section>
+
+  <main>
+    <h2>AS MARCAS QUERIDINHAS COM CONDIÇÕES QUE SÓ A GENTE TEM</h2>
+    <section class="brands">
+      <a href="maincompra.html" class="brand-card">
+        <img src="Icons/polo.webp" alt="Polo Wear">
+        <button>Confira</button>
+      </a>
+      <a href="maincompra.html" class="brand-card">
+        <img src="Icons/lacoste.webp" alt="Lacoste">
+        <button>Confira</button>
+      </a>
+      <a href="maincompra.html" class="brand-card">
+        <img src="Icons/democrata.webp" alt="Democrata">
+        <button>Confira</button>
+      </a>
+      <a href="maincompra.html" class="brand-card">
+        <img src="Icons/lupo.webp" alt="Lupo">
+        <button>Confira</button>
+      </a>
+      <a href="maincompra.html" class="brand-card">
+        <img src="Icons/vizzano.webp" alt="Vizzano">
+        <button>Confira</button>
+      </a>
+    </section>
+
+    <h2>CONFIRA TAMBÉM</h2>
+    <section class="categories">
+      <div class="category-list">
+        <a href="maincompra.html" class="category">
+          <img src="Icons/jaquetas.webp" alt="Jaquetas">
+          <p>Jaquetas</p>
+        </a>
+        <a href="maincompra.html" class="category">
+          <img src="Icons/vestidos.webp" alt="Vestidos">
+          <p>Vestidos</p>
+        </a>
+        <a href="maincompra.html" class="category">
+          <img src="Icons/jeans.webp" alt="Jeans">
+          <p>Jeans</p>
+        </a>
+        <a href="maincompra.html" class="category">
+          <img src="Icons/moletons.webp" alt="Moletons">
+          <p>Moletons</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+
+
+  <script src="script.js"></script>
+  <script src="entrar.js"></script>
+  <script src="carrinho.js"></script>
+  <script src="botaoCompra.js"></script>
+</body>
+</html>

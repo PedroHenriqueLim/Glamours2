@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GLAMOUR'S</title>
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+  <header>
+    <div class="top-black">
+      <div class="logo-title">
+        <div class="logo">GG</div>
+        <h1>GLAMOUR'S</h1>
+      </div>
+      <div class="icons">
+        <div class="icon">
+          <a><img src="Icons/user.png" alt="Entrar"></a>
+          <a class="link__entrar" href="entrar.html"><p class="nome__entrar">Entrar</p></a>
+        </div>
+        <div class="icon carrinho-icon">
+          <a href="carrinho.html">
+            <img class="carrinho" src="Icons/carrinho.png" alt="Carrinho">
+            <span id="contador-carrinho" class="contador-carrinho">0</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+</header>
+
+<main class="checkout-container">
+
+    <div class="pagamento-esquerdo" id="pagamentoEsquerdo">
+      <h2>Obrigado por comprar com a gente!</h2>
+      <p class="texto-final">Agora finalize sua compra abaixo.</p>
+      <h3>Total: <span id="totalCompra">R$ 0,00</span></h3>
+      <div id="areaPagamento"></div>
+    </div>
+
+    <div class="pagamento-direito">
+      <h2>Escolha a forma de pagamento</h2>
+      <div class="opcoes-pagamento">
+        <label><input type="radio" name="metodo" value="pix"> Pix</label>
+        <label><input type="radio" name="metodo" value="cartao"> Cartão de Crédito/Débito</label>
+        <label><input type="radio" name="metodo" value="boleto"> Boleto Bancário</label>
+      </div>
+    </div>
+  </main>
+
+  <script src="checkout.js"></script>
+  <script src="entrar.js"></script>
+  <script src="carrinho.js"></script>
+</body>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GLAMOUR'S - Loja de Roupas</title>
+  <link rel="stylesheet" href="maincompra.css" />
+</head>
+<body>
+
+ 
+   <header>
+    <div class="top-black">
+      <div class="logo-title">
+        <div class="logo">GG</div>
+        <h1>GLAMOUR'S</h1>
+      </div>
+      <div class="icons">
+        <div class="icon">
+          <a><img src="Icons/user.png" alt="Usuário"></a>
+       
+          <a class="link__entrar" href="entrar.html"><p class="nome__entrar">Entrar</p></a>
+        </div>
+       <div class="icon carrinho-icon">
+          <a href="carrinho.html">
+            <img class="carrinho" src="Icons/carrinho.png" alt="Carrinho">
+            <span id="contador-carrinho" class="contador-carrinho">0</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <section class="main-content">
+
+    <aside class="sidebar">
+      <input type="text" id="searchInput" placeholder="Pesquisar produtos..." />
+
+      <div class="filter-group">
+        <h3>Marcas</h3>
+        <label><input type="checkbox" class="filtro" value="Polo"> Polo Wear</label>
+        <label><input type="checkbox" class="filtro" value="Lacoste"> Lacoste</label>
+        <label><input type="checkbox" class="filtro" value="Democrata"> Democrata</label>
+        <label><input type="checkbox" class="filtro" value="Lupo"> Lupo</label>
+        <label><input type="checkbox" class="filtro" value="Vizzano"> Vizzano</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Gênero</h3>
+        <label><input type="checkbox" class="filtro" value="Masculino"> Masculino</label>
+        <label><input type="checkbox" class="filtro" value="Feminino"> Feminino</label>
+      </div>
+
+      <div class="filter-group">
+        <h3>Tipo de Produto</h3>
+        <label><input type="checkbox" class="filtro" value="Sapato"> Sapatos</label>
+        <label><input type="checkbox" class="filtro" value="Roupa"> Roupas</label>
+        <label><input type="checkbox" class="filtro" value="Jaqueta"> Jaquetas Jeans</label>
+        <label><input type="checkbox" class="filtro" value="Vestido"> Vestidos</label>
+      </div>
+    </aside>
+
+ 
+    <div class="produtos">
+    
+      <div class="card" data-marca="Polo" data-genero="Feminino" data-tipo="Roupa">
+        <a href="polowear.html"><img src="Icons/jeanspolo.webp" alt="Produto"></a>
+        <h4>Calça Jeans Polo Wear Wide Leg Feminina - Azul</h4>
+        <p>R$ 69,99</p>
+      </div>
+      <div class="card" data-marca="Polo" data-genero="Feminino" data-tipo="Roupa">
+        <a href="polowear4.html"><img src="Icons/regatapolo.webp" alt="Produto"></a>
+        <h4>Regata Feminina Ribana Penteada Polo Wear Mescla - Mescla</h4>
+        <p>R$ 69,99</p>
+      </div>
+      <div class="card" data-marca="Polo" data-genero="Masculino" data-tipo="Roupa">
+        <a href="polowear2.html"><img src="Icons/camisapolo.webp" alt="Produto"></a>
+        <h4>Polo Masculina Meia Malha Polo Wear Verde Escuro - Verde</h4>
+        <p>R$ 89,99</p>
+      </div>
+      <div class="card" data-marca="Polo" data-genero="Masculino" data-tipo="Roupa">
+        <a href="polowear3.html"><img src="Icons/moletompolo.webp" alt="Produto"></a>
+        <h4>Blusa Moletom Masculina Com Zíper Polo Wear Mescla Médio - Mescla</h4>
+        <p>R$ 199,99</p>
+      </div>
+
+     
+      <div class="card" data-marca="Lacoste" data-genero="Feminino" data-tipo="Roupa">
+        <a href="lacoste.html"><img src="Icons/casuallacoste.webp" alt="Produto"></a>
+        <h4>Camiseta Lacoste Casual Feminina - Preto</h4>
+        <p>R$ 180,49</p>
+      </div>
+      <div class="card" data-marca="Lacoste" data-genero="Feminino" data-tipo="Roupa">
+        <a href="lacoste2.html"><img src="Icons/pololacoste.webp" alt="Produto"></a>
+        <h4>Camisa Polo Lacoste Feminina - Preto</h4>
+        <p>R$ 635,55</p>
+      </div>
+      <div class="card" data-marca="Lacoste" data-genero="Masculino" data-tipo="Roupa">
+        <a href="lacoste3.html"><img src="Icons/camisetalacoste.webp" alt="Produto"></a>
+        <h4>Camiseta Lacoste Logo Masculina - Branco</h4>
+        <p>R$ 359,10</p>
+      </div>
+      <div class="card" data-marca="Lacoste" data-genero="Masculino" data-tipo="Roupa">
+        <a href="lacoste4.html"><img src="Icons/lacostecasual.webp" alt="Produto"></a>
+        <h4>Camiseta Lacoste Casual Masculina - Preto</h4>
+        <p>R$ 246,99</p>
+      </div>
+
+    
+      <div class="card" data-marca="Democrata" data-genero="Masculino" data-tipo="Sapato">
+        <a href="democrata.html"><img src="Icons/demosapatenis.webp" alt="Produto"></a>
+        <h4>Sapatênis Masculino Democrata Denim Mike Casual Couro Cadarço Conforto 240601 - Preto</h4>
+        <p>R$ 299,89</p>
+      </div>
+      <div class="card" data-marca="Democrata" data-genero="Masculino" data-tipo="Sapato">
+        <a href="democrata2.html"><img src="Icons/demosocial.webp" alt="Produto"></a>
+        <h4>Sapato Social Couro Democrata Aspen Masculino - Café</h4>
+        <p>R$ 289,89</p>
+      </div>
+      <div class="card" data-marca="Democrata" data-genero="Masculino" data-tipo="Sapato">
+        <a href="democrata3.html"><img src="Icons/democouro.webp" alt="Produto"></a>
+        <h4>Tênis Couro Democrata Denim Block Masculino - Branco</h4>
+        <p>R$ 242,51</p>
+      </div>
+      <div class="card" data-marca="Democrata" data-genero="Masculino" data-tipo="Sapato">
+        <a href="democrata4.html"><img src="Icons/demooliver.webp" alt="Produto"></a>
+        <h4>Sapato Masculino Democrata Oliver Social Clássico Cadarço Couro Conforto 273202 - Preto</h4>
+        <p>R$ 329,89</p>
+      </div>
+
+      <!-- Lupo -->
+      <div class="card" data-marca="Lupo" data-genero="Masculino" data-tipo="Roupa">
+        <a href="lupo3.html"><img src="Icons/lsportlupo.webp" alt="Produto"></a>
+        <h4>Camiseta Lupo Lsport Am Basic Corefit - Preto</h4>
+        <p>R$ 97,18</p>
+      </div>
+      <div class="card" data-marca="Lupo" data-genero="Feminino" data-tipo="Roupa">
+        <a href="lupo.html"><img src="Icons/toplupo.webp" alt="Produto"></a>
+        <h4>Top Lupo Sem Costura Control - Bege</h4>
+        <p>R$ 108,29</p>
+      </div>
+      <div class="card" data-marca="Lupo" data-genero="Feminino" data-tipo="Roupa">
+        <a href="lupo2.html"><img src="Icons/lupocamiseta.webp" alt="Produto"></a>
+        <h4>Camiseta Lupo Feminina Básica Sport Running Dia a Dia - Azul</h4>
+        <p>R$ 98,91</p>
+      </div>
+      <div class="card" data-marca="Lupo" data-genero="Feminino" data-tipo="Roupa">
+        <a href="lupo4.html"><img src="Icons/modellupo.webp" alt="Produto"></a>
+        <h4>Kit 3 Shorts Modelador Lupo Bermuda Cinta Abdominal Diminui Barriga Levanta Bumbum Calcinha Sinta - Preto</h4>
+        <p>R$ 85,49</p>
+      </div>
+
+      <!-- Vizzano -->
+      <div class="card" data-marca="Vizzano" data-genero="Feminino" data-tipo="Sapato">
+        <a href="vizzano.html"><img src="Icons/vizzanocoturno.webp" alt="Produto"></a>
+        <h4>Bota Coturno Vizzano Metalizada Salto Alto Feminina - Prata</h4>
+        <p>R$ 178,12</p>
+      </div>
+      <div class="card" data-marca="Vizzano" data-genero="Feminino" data-tipo="Sapato">
+        <a href="vizzano2.html"><img src="Icons/sandalia.webp" alt="Produto"></a>
+        <h4>Sandália Meia Pata Vizzano Salto Grosso Alto Feminina - Branco</h4>
+        <p>R$ 99,18</p>
+      </div>
+      <div class="card" data-marca="Vizzano" data-genero="Feminino" data-tipo="Sapato">
+        <a href="vizzano3.html"><img src="Icons/scarpin.webp" alt="Produto"></a>
+        <h4>Scarpin Vizzano Salto Alto Bico Fino - Vermelho Escuro</h4>
+        <p>R$ 83,91</p>
+      </div>
+      <div class="card" data-marca="Vizzano" data-genero="Feminino" data-tipo="Sapato">
+        <a href="vizzano4.html"><img src="Icons/chelsea.webp" alt="Produto"></a>
+        <h4>Bota Chelsea Vizzano Tratorada Feminina - Off White</h4>
+        <p>R$ 155,99</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="maincompra.js"></script>
+  <script src="entrar.js"></script>
+   <script src="carrinho.js"></script>
+  <script src="botaoCompra.js"></script>
+</body>
+</html>
